@@ -15,7 +15,7 @@
 
 ![Comparaison 2D PCA vs t-SNE vs UMAP sur MNIST Digits](images/pca_tsne_umap_comparison.png)
 
-> **Ce que ce graphique prouve :** Sur des images haute dimension (64 pixels), la projection linéaire **PCA** écrase et mélange les classes (`Silhouette = 0,105`), alors que les méthodes non linéaires révèlent la structure réelle en 10 îlots distincts. **Conclusion :** **UMAP** obtient la meilleure séparation globale (`Silhouette = 0,625`, **+12,6 %** devant t-SNE `0,555` et **×6** devant PCA), justifiant son choix pour l'exploration visuelle et le clustering de données complexes.
+> Sur des images haute dimension (64 pixels), la projection linéaire **PCA** écrase et mélange les classes (`Silhouette = 0,105`), alors que les méthodes non linéaires révèlent la structure réelle en 10 îlots distincts. **Conclusion :** **UMAP** obtient la meilleure séparation globale (`Silhouette = 0,625`, **+12,6 %** devant t-SNE `0,555` et **×6** devant PCA), justifiant son choix pour l'exploration visuelle et le clustering de données complexes.
 <!-- PORTFOLIO-HIGHLIGHTS:END -->
 
 
